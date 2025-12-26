@@ -3837,7 +3837,7 @@ function CheckItemBPCRBPCR(r0_206)
     end
   end
 end
-local r14_0 = loadstring(game:HttpGet("https://raw.githubusercontent.com/phambinhminhmfs/codephuthuocredzhub/refs/heads/main/codephuthuocredzhub.lua"))():MakeWindow({
+local r14_0 = loadstring(game:HttpGet("https://raw.githubusercontent.com/farehamhz/RedzLib/main/RedzLib"))():MakeWindow({
   Title = "redz Hub",
   SubTitle = "by Minh Fansub",
   SaveFolder = "Redz | redz lib v5.lua",
